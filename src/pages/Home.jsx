@@ -5,7 +5,7 @@ import Navbar from "../Components/Navbar";
 
 const data = [
   { option: "Voucher 100k", style: { backgroundColor: "#f87171", textColor: "white" } },
-  { option: "Voucher 50k", style: { backgroundColor: "#60a5fa", textColor: "white" } },
+  { option: "Voucher 500k", style: { backgroundColor: "#60a5fa", textColor: "white" } },
   { option: "Thêm 100 điểm", style: { backgroundColor: "#34d399", textColor: "white" } },
   { option: "Chúc bạn may mắn", style: { backgroundColor: "#facc15", textColor: "black" } },
 ];
